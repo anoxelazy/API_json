@@ -5,35 +5,35 @@
   ],
   "period": "พฤศจิกายน 2569",
   "is_partial": true,
-  "updated_at": "2026-11-28T03:55:10+07:00",
+  "updated_at": "2026-11-29T03:55:10+07:00",
   "ranks": [
     {
       "rank": 1,
       "emp_id": "68191",
       "full_name": "ศักดิ์สิทธิ์ น้ำจันทร์",
       "location": "สิงห์บุรี",
-      "reports": 818
+      "reports": 857
     },
     {
       "rank": 2,
       "emp_id": "80232",
       "full_name": "วันดี ดอกพุฒ",
       "location": "คลังe-com",
-      "reports": 778
+      "reports": 795
     },
     {
       "rank": 3,
       "emp_id": "80770",
       "full_name": "เกษมพงศ์ เกลี้ยงบุญอาน",
       "location": "สุราษฎร์ธานี",
-      "reports": 664
+      "reports": 687
     },
     {
       "rank": 4,
       "emp_id": "10164046",
       "full_name": "สุรินทร์",
       "location": "สุรินทร์",
-      "reports": 641
+      "reports": 664
     },
     {
       "rank": 5,
@@ -54,28 +54,28 @@
       "emp_id": "68037",
       "full_name": "วรวิทย์ กระดุมจิตร",
       "location": "นครศรีธรรมราช",
-      "reports": 447
+      "reports": 448
     },
     {
       "rank": 8,
       "emp_id": "64244",
       "full_name": "วิพงษ์ศิริ พันธ์จันทร์",
       "location": "อุบลราชธานี(วารินชำราบ)",
-      "reports": 420
+      "reports": 445
     },
     {
       "rank": 9,
+      "emp_id": "80476",
+      "full_name": "มนตรี รักสกุล",
+      "location": "สุพรรณบุรี",
+      "reports": 394
+    },
+    {
+      "rank": 10,
       "emp_id": "69112",
       "full_name": "จารูกิตติ์ ศิลาทอง",
       "location": "ชุมพร",
       "reports": 391
-    },
-    {
-      "rank": 10,
-      "emp_id": "80476",
-      "full_name": "มนตรี รักสกุล",
-      "location": "สุพรรณบุรี",
-      "reports": 376
     }
   ]
 }
