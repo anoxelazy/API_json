@@ -5,77 +5,77 @@
   ],
   "period": "ธันวาคม 2569",
   "is_partial": true,
-  "updated_at": "2026-12-02T03:55:10+07:00",
+  "updated_at": "2026-12-03T03:55:10+07:00",
   "ranks": [
     {
       "rank": 1,
-      "emp_id": "พัทยา",
-      "full_name": "พัทยา",
-      "location": "พัทยา",
-      "reports": 18
-    },
-    {
-      "rank": 2,
-      "emp_id": "63014",
-      "full_name": "พัชรินทร์ เรืองเดช",
-      "location": "คลังหน้าบ้าน",
-      "reports": 16
-    },
-    {
-      "rank": 3,
       "emp_id": "68191",
       "full_name": "ศักดิ์สิทธิ์ น้ำจันทร์",
       "location": "สิงห์บุรี",
-      "reports": 16
+      "reports": 108
     },
     {
-      "rank": 4,
+      "rank": 2,
       "emp_id": "10164046",
       "full_name": "สุรินทร์",
       "location": "สุรินทร์",
-      "reports": 12
+      "reports": 65
+    },
+    {
+      "rank": 3,
+      "emp_id": "พัทยา",
+      "full_name": "พัทยา",
+      "location": "พัทยา",
+      "reports": 50
+    },
+    {
+      "rank": 4,
+      "emp_id": "69113",
+      "full_name": "เอกรัฐ ภุกดีบุรี",
+      "location": "ชุมพร",
+      "reports": 50
     },
     {
       "rank": 5,
-      "emp_id": "61082",
-      "full_name": "กฤษฎา เติมดี",
-      "location": "แจ้งวัฒนะ",
-      "reports": 11
-    },
-    {
-      "rank": 6,
-      "emp_id": "66131",
-      "full_name": "ดวงใจ บัวสี",
-      "location": "คลังe-com",
-      "reports": 11
-    },
-    {
-      "rank": 7,
-      "emp_id": "81719",
-      "full_name": "วริศรา เดชรัศมี",
-      "location": "คลังจ่ายภาคกลาง",
-      "reports": 10
-    },
-    {
-      "rank": 8,
       "emp_id": "68037",
       "full_name": "วรวิทย์ กระดุมจิตร",
       "location": "นครศรีธรรมราช",
-      "reports": 9
+      "reports": 38
+    },
+    {
+      "rank": 6,
+      "emp_id": "61082",
+      "full_name": "กฤษฎา เติมดี",
+      "location": "แจ้งวัฒนะ",
+      "reports": 34
+    },
+    {
+      "rank": 7,
+      "emp_id": "80770",
+      "full_name": "เกษมพงศ์ เกลี้ยงบุญอาน",
+      "location": "สุราษฎร์ธานี",
+      "reports": 33
+    },
+    {
+      "rank": 8,
+      "emp_id": "80476",
+      "full_name": "มนตรี รักสกุล",
+      "location": "สุพรรณบุรี",
+      "reports": 32
     },
     {
       "rank": 9,
-      "emp_id": "10164022",
-      "full_name": "กาญจนบุรี",
-      "location": "กาญจนบุรี",
-      "reports": 8
+      "emp_id": "80232",
+      "full_name": "วันดี ดอกพุฒ",
+      "location": "คลังe-com",
+      "reports": 31
     },
     {
       "rank": 10,
-      "emp_id": "67090",
-      "full_name": "พิลาวัลย์ ศรีเผือก",
-      "location": "คลังหน้าบ้าน",
-      "reports": 8
+      "emp_id": "67021",
+      "full_name": "สุรศักดิ์ มีขำ",
+      "location": "พิษณุโลก",
+      "reports": 29
     }
   ]
 }
