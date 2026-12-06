@@ -5,77 +5,77 @@
   ],
   "period": "ธันวาคม 2569",
   "is_partial": true,
-  "updated_at": "2026-12-06T03:55:10+07:00",
+  "updated_at": "2026-12-07T03:55:10+07:00",
   "ranks": [
     {
       "rank": 1,
       "emp_id": "68191",
       "full_name": "ศักดิ์สิทธิ์ น้ำจันทร์",
       "location": "สิงห์บุรี",
-      "reports": 162
+      "reports": 174
     },
     {
       "rank": 2,
       "emp_id": "10164046",
       "full_name": "สุรินทร์",
       "location": "สุรินทร์",
-      "reports": 145
+      "reports": 152
     },
     {
       "rank": 3,
+      "emp_id": "พัทยา",
+      "full_name": "พัทยา",
+      "location": "พัทยา",
+      "reports": 109
+    },
+    {
+      "rank": 4,
       "emp_id": "80232",
       "full_name": "วันดี ดอกพุฒ",
       "location": "คลังe-com",
       "reports": 102
     },
     {
-      "rank": 4,
-      "emp_id": "พัทยา",
-      "full_name": "พัทยา",
-      "location": "พัทยา",
-      "reports": 100
-    },
-    {
       "rank": 5,
       "emp_id": "68037",
       "full_name": "วรวิทย์ กระดุมจิตร",
       "location": "นครศรีธรรมราช",
-      "reports": 92
+      "reports": 96
     },
     {
       "rank": 6,
-      "emp_id": "80770",
-      "full_name": "เกษมพงศ์ เกลี้ยงบุญอาน",
-      "location": "สุราษฎร์ธานี",
-      "reports": 83
-    },
-    {
-      "rank": 7,
       "emp_id": "67021",
       "full_name": "สุรศักดิ์ มีขำ",
       "location": "พิษณุโลก",
-      "reports": 82
+      "reports": 94
+    },
+    {
+      "rank": 7,
+      "emp_id": "80770",
+      "full_name": "เกษมพงศ์ เกลี้ยงบุญอาน",
+      "location": "สุราษฎร์ธานี",
+      "reports": 90
     },
     {
       "rank": 8,
       "emp_id": "64244",
       "full_name": "วิพงษ์ศิริ พันธ์จันทร์",
       "location": "อุบลราชธานี(วารินชำราบ)",
-      "reports": 69
+      "reports": 76
     },
     {
       "rank": 9,
       "emp_id": "69113",
       "full_name": "เอกรัฐ ภุกดีบุรี",
       "location": "ชุมพร",
-      "reports": 66
+      "reports": 71
     },
     {
       "rank": 10,
-      "emp_id": "69112",
-      "full_name": "จารูกิตติ์ ศิลาทอง",
-      "location": "ชุมพร",
-      "reports": 58
+      "emp_id": "80476",
+      "full_name": "มนตรี รักสกุล",
+      "location": "สุพรรณบุรี",
+      "reports": 65
     }
   ]
 }
