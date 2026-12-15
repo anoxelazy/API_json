@@ -5,7 +5,7 @@
   ],
   "period": "ธันวาคม 2569",
   "is_partial": true,
-  "updated_at": "2026-12-15T03:55:10+07:00",
+  "updated_at": "2026-12-16T03:55:10+07:00",
   "ranks": [
     {
       "rank": 1,
@@ -19,49 +19,49 @@
       "emp_id": "10164046",
       "full_name": "สุรินทร์",
       "location": "สุรินทร์",
-      "reports": 496
+      "reports": 553
     },
     {
       "rank": 3,
       "emp_id": "80232",
       "full_name": "วันดี ดอกพุฒ",
       "location": "คลังe-com",
-      "reports": 421
+      "reports": 471
     },
     {
       "rank": 4,
-      "emp_id": "68037",
-      "full_name": "วรวิทย์ กระดุมจิตร",
-      "location": "นครศรีธรรมราช",
-      "reports": 339
-    },
-    {
-      "rank": 5,
       "emp_id": "69112",
       "full_name": "จารูกิตติ์ ศิลาทอง",
       "location": "ชุมพร",
-      "reports": 309
+      "reports": 391
+    },
+    {
+      "rank": 5,
+      "emp_id": "68037",
+      "full_name": "วรวิทย์ กระดุมจิตร",
+      "location": "นครศรีธรรมราช",
+      "reports": 389
     },
     {
       "rank": 6,
       "emp_id": "พัทยา",
       "full_name": "พัทยา",
       "location": "พัทยา",
-      "reports": 299
+      "reports": 374
     },
     {
       "rank": 7,
       "emp_id": "80770",
       "full_name": "เกษมพงศ์ เกลี้ยงบุญอาน",
       "location": "สุราษฎร์ธานี",
-      "reports": 294
+      "reports": 350
     },
     {
       "rank": 8,
       "emp_id": "67021",
       "full_name": "สุรศักดิ์ มีขำ",
       "location": "พิษณุโลก",
-      "reports": 285
+      "reports": 327
     },
     {
       "rank": 9,
@@ -72,10 +72,10 @@
     },
     {
       "rank": 10,
-      "emp_id": "80476",
-      "full_name": "มนตรี รักสกุล",
-      "location": "สุพรรณบุรี",
-      "reports": 229
+      "emp_id": "10165063",
+      "full_name": "อ่อนนุช อ่อนนุช",
+      "location": "อ่อนนุช",
+      "reports": 244
     }
   ]
 }
