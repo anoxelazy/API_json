@@ -5,21 +5,21 @@
   ],
   "period": "ธันวาคม 2569",
   "is_partial": true,
-  "updated_at": "2026-12-20T03:55:10+07:00",
+  "updated_at": "2026-12-21T03:55:10+07:00",
   "ranks": [
     {
       "rank": 1,
       "emp_id": "10164046",
       "full_name": "สุรินทร์",
       "location": "สุรินทร์",
-      "reports": 649
+      "reports": 679
     },
     {
       "rank": 2,
       "emp_id": "68191",
       "full_name": "ศักดิ์สิทธิ์ น้ำจันทร์",
       "location": "สิงห์บุรี",
-      "reports": 625
+      "reports": 648
     },
     {
       "rank": 3,
@@ -33,49 +33,49 @@
       "emp_id": "พัทยา",
       "full_name": "พัทยา",
       "location": "พัทยา",
-      "reports": 501
+      "reports": 526
     },
     {
       "rank": 5,
       "emp_id": "68037",
       "full_name": "วรวิทย์ กระดุมจิตร",
       "location": "นครศรีธรรมราช",
-      "reports": 466
+      "reports": 492
     },
     {
       "rank": 6,
-      "emp_id": "69112",
-      "full_name": "จารูกิตติ์ ศิลาทอง",
-      "location": "ชุมพร",
-      "reports": 417
-    },
-    {
-      "rank": 7,
       "emp_id": "80770",
       "full_name": "เกษมพงศ์ เกลี้ยงบุญอาน",
       "location": "สุราษฎร์ธานี",
-      "reports": 409
+      "reports": 425
+    },
+    {
+      "rank": 7,
+      "emp_id": "69112",
+      "full_name": "จารูกิตติ์ ศิลาทอง",
+      "location": "ชุมพร",
+      "reports": 425
     },
     {
       "rank": 8,
       "emp_id": "67021",
       "full_name": "สุรศักดิ์ มีขำ",
       "location": "พิษณุโลก",
-      "reports": 383
+      "reports": 391
     },
     {
       "rank": 9,
-      "emp_id": "10165063",
-      "full_name": "อ่อนนุช อ่อนนุช",
-      "location": "อ่อนนุช",
-      "reports": 323
+      "emp_id": "67160",
+      "full_name": "พิพัฒน์ เนตรน้อย",
+      "location": "ปราจีนบุรี",
+      "reports": 353
     },
     {
       "rank": 10,
-      "emp_id": "64244",
-      "full_name": "วิพงษ์ศิริ พันธ์จันทร์",
-      "location": "อุบลราชธานี(วารินชำราบ)",
-      "reports": 307
+      "emp_id": "10165063",
+      "full_name": "อ่อนนุช อ่อนนุช",
+      "location": "อ่อนนุช",
+      "reports": 325
     }
   ]
 }
