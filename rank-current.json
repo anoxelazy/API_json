@@ -5,21 +5,21 @@
   ],
   "period": "ธันวาคม 2569",
   "is_partial": true,
-  "updated_at": "2026-12-26T03:39:26+07:00",
+  "updated_at": "2026-12-27T03:39:26+07:00",
   "ranks": [
     {
       "rank": 1,
       "emp_id": "10164046",
       "full_name": "สุรินทร์",
       "location": "สุรินทร์",
-      "reports": 769
+      "reports": 780
     },
     {
       "rank": 2,
       "emp_id": "68191",
       "full_name": "ศักดิ์สิทธิ์ น้ำจันทร์",
       "location": "สิงห์บุรี",
-      "reports": 741
+      "reports": 757
     },
     {
       "rank": 3,
@@ -33,21 +33,21 @@
       "emp_id": "พัทยา",
       "full_name": "พัทยา",
       "location": "พัทยา",
-      "reports": 638
+      "reports": 658
     },
     {
       "rank": 5,
       "emp_id": "68037",
       "full_name": "วรวิทย์ กระดุมจิตร",
       "location": "นครศรีธรรมราช",
-      "reports": 545
+      "reports": 549
     },
     {
       "rank": 6,
       "emp_id": "80770",
       "full_name": "เกษมพงศ์ เกลี้ยงบุญอาน",
       "location": "สุราษฎร์ธานี",
-      "reports": 522
+      "reports": 539
     },
     {
       "rank": 7,
@@ -68,14 +68,14 @@
       "emp_id": "64244",
       "full_name": "วิพงษ์ศิริ พันธ์จันทร์",
       "location": "อุบลราชธานี(วารินชำราบ)",
-      "reports": 368
+      "reports": 378
     },
     {
       "rank": 10,
-      "emp_id": "67160",
-      "full_name": "พิพัฒน์ เนตรน้อย",
-      "location": "ปราจีนบุรี",
-      "reports": 363
+      "emp_id": "10165063",
+      "full_name": "อ่อนนุช อ่อนนุช",
+      "location": "อ่อนนุช",
+      "reports": 369
     }
   ]
 }
