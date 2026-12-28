@@ -5,14 +5,14 @@
   ],
   "period": "ธันวาคม 2569",
   "is_partial": true,
-  "updated_at": "2026-12-28T03:39:26+07:00",
+  "updated_at": "2026-12-29T03:39:32+07:00",
   "ranks": [
     {
       "rank": 1,
       "emp_id": "10164046",
       "full_name": "สุรินทร์",
       "location": "สุรินทร์",
-      "reports": 800
+      "reports": 803
     },
     {
       "rank": 2,
@@ -26,7 +26,7 @@
       "emp_id": "80232",
       "full_name": "วันดี ดอกพุฒ",
       "location": "คลังe-com",
-      "reports": 690
+      "reports": 711
     },
     {
       "rank": 4,
@@ -47,14 +47,14 @@
       "emp_id": "80770",
       "full_name": "เกษมพงศ์ เกลี้ยงบุญอาน",
       "location": "สุราษฎร์ธานี",
-      "reports": 549
+      "reports": 550
     },
     {
       "rank": 7,
       "emp_id": "67021",
       "full_name": "สุรศักดิ์ มีขำ",
       "location": "พิษณุโลก",
-      "reports": 477
+      "reports": 481
     },
     {
       "rank": 8,
@@ -68,7 +68,7 @@
       "emp_id": "64244",
       "full_name": "วิพงษ์ศิริ พันธ์จันทร์",
       "location": "อุบลราชธานี(วารินชำราบ)",
-      "reports": 391
+      "reports": 396
     },
     {
       "rank": 10,
